@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Relay: AI Session Monitor의 세션 폴더 연결, 상태 확인 및 지원 문의 방법을 안내합니다.">
+  <title>Mac용 Relay · Relay: AI Session Monitor</title>
+  <link rel="alternate" hreflang="en" href="index.html">
+  <link rel="alternate" hreflang="ko" href="ko.html">
+  <link rel="stylesheet" href="relay.css">
+</head>
+<body>
+  <a href="#main" class="skip">본문으로 건너뛰기</a>
+  <header>
+    <a class="brand" href="ko.html"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>Relay</a>
+    <nav aria-label="사이트">
+      <a href="ko.html" aria-current="page">고객지원</a>
+      <a href="privacy-ko.html">개인정보 처리방침</a>
+      <a lang="en" hreflang="en" href="index.html">English</a>
+    </nav>
+  </header>
+  <div class="layout">
+    <nav class="sections" aria-label="이 페이지에서">
+        <a href="#setup">폴더 연결</a>
+        <a href="#sessions">세션 이동</a>
+        <a href="#help">자주 묻는 질문</a>
+        <a href="#contact">지원 문의</a>
+    </nav>
+    <main id="main" tabindex="-1">
+      <h1>Mac용 Relay</h1>
+      <p class="lead">Codex와 Claude Code의 최근 세션을 패널과 메뉴 막대에서 확인할 수 있습니다. Relay는 macOS 14 이상에서 한국어와 영어를 지원합니다.</p>
+
+      <section id="setup">
+        <h2>세션 폴더 연결</h2>
+        <p><strong>예시 세션 둘러보기</strong>를 선택하면 폴더 접근을 허용하기 전에 패널을 사용해 볼 수 있습니다.</p>
+        <ol>
+          <li>패널 상단의 <strong>세션 폴더</strong>를 열고 사용하는 도구 옆에서 <strong>폴더 선택</strong>을 누릅니다.</li>
+          <li>폴더 선택 창에서 <kbd>⇧ Shift</kbd> <kbd>⌘ Command</kbd> <kbd>G</kbd>를 함께 누릅니다. 아래 표에서 사용하는 도구의 경로를 찾아 입력한 뒤 Return 키를 누릅니다.</li>
+          <li>폴더를 선택하면 Relay에 읽기 권한이 부여됩니다. 두 도구를 모두 사용하면 각 폴더를 차례로 연결합니다.</li>
+        </ol>
+        <div class="paths">
+          <p><strong>기본 폴더 경로</strong></p>
+          <dl>
+            <div><dt>Codex</dt><dd><code>~/.codex</code></dd></div>
+            <div><dt>Claude Code</dt><dd><code>~/.claude</code></dd></div>
+          </dl>
+        </div>
+        <p>폴더 접근을 중지하려면 <strong>세션 폴더</strong>에서 <strong>연결 해제</strong>를 선택합니다. 원본 파일은 그대로 유지됩니다.</p>
+      </section>
+
+      <section id="sessions">
+        <h2>세션으로 이동</h2>
+        <dl>
+          <dt>데스크톱 앱</dt>
+          <dd>세션을 선택하면 연결된 앱에서 대화를 엽니다. 개별 대화 링크를 지원하지 않는 경우에는 앱이 열립니다. 링크가 작동하지 않으면 해당 앱이 설치되어 있는지, 앱에서 대화를 직접 열 수 있는지 확인합니다.</dd>
+          <dt>터미널 세션</dt>
+          <dd>CLI 세션을 선택해 재개 명령을 확인하고 <strong>명령 복사</strong>를 누릅니다. 터미널에서 해당 프로젝트 폴더로 이동한 뒤 명령을 실행합니다. Relay는 명령을 자동으로 실행하거나 터미널 탭을 선택하지 않습니다.</dd>
+          <dt>Dot과 Muse</dt>
+          <dd>Codex에 호환되는 프로필 정보가 있으면 Dot이 표시됩니다. 세션 폴더를 연결한 상태에서는 실행 중인 Muse를 화면 앞으로 가져올 수 있습니다. 개별 Muse 대화로 이동하는 기능은 지원하지 않습니다.</dd>
+        </dl>
+      </section>
+
+      <section id="help">
+        <h2>자주 묻는 질문</h2>
+        <h3>세션이 목록에 보이지 않습니다.</h3>
+        <p>검색어와 필터를 지운 뒤 <kbd>⌘ R</kbd>을 누릅니다. Relay는 최근 24시간의 세션 기록을 확인합니다. 도구에 따라 종료된 세션은 목록에서 사라질 수 있습니다. 폴더 위치가 바뀌었거나 접근 권한이 만료되었다면 실제 폴더를 다시 선택합니다. 바로가기는 사용할 수 없습니다.</p>
+        <h3>‘미확인’은 어떤 상태입니까?</h3>
+        <p>세션 상태는 도구가 마지막으로 저장한 기록을 기준으로 표시합니다. 이미 종료된 세션이 보일 수 있습니다. Codex와 Claude Code가 최근 15분 동안 상태를 기록하지 않았거나 기록을 해석할 수 없으면 ‘미확인’으로 표시합니다. <strong>패널 설정</strong>에서 수동 갱신이나 5초, 10초, 30초, 60초 간격의 자동 갱신을 선택할 수 있습니다.</p>
+        <h3>세션을 고정하거나 숨기고 싶습니다.</h3>
+        <p>세션 위에 포인터를 올리면 고정과 목록 제거 버튼이 나타납니다. 하단의 눈 모양 메뉴에서 숨긴 세션을 다시 표시할 수 있습니다. 원본 대화와 진행 중인 작업은 유지됩니다.</p>
+        <h3>앱 언어는 어디에서 변경합니까?</h3>
+        <p>Relay는 Mac의 선호 언어 순서를 따릅니다. 시스템 설정의 일반 → 언어 및 지역에서 한국어 또는 영어를 선택한 뒤 Relay를 종료하고 다시 엽니다.</p>
+      </section>
+
+      <section id="contact">
+        <h2>지원 문의</h2>
+        <p>Relay와 macOS 버전, 사용한 도구, 문제가 발생한 상황을 간략히 남겨 주시면 개발자 Jinyong Choi가 확인합니다. 한국어와 영어로 문의하실 수 있습니다.</p>
+        <p><strong>GitHub 이슈는 누구나 열람할 수 있습니다.</strong> 개인정보, 세션 제목, 명령, 식별자, 파일 경로와 비공개 정보가 담긴 화면 캡처는 제외해 주세요.</p>
+        <a class="contact-link" href="https://github.com/it794613/relay-support/issues/new">GitHub에서 지원 문의 남기기</a>
+      </section>
+    </main>
+  </div>
+  <footer>
+    <span>Relay: AI Session Monitor</span>
+    <span>© 2027 Jinyong Choi</span>
+  </footer>
+</body>
+</html>
